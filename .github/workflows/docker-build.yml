@@ -35,7 +35,7 @@ jobs:
           context: ./backend
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/clothing-backend:latest
+            ghcr.io/manoj4201/clothing-backend:latest
 
 
       - name: Build frontend image
@@ -44,4 +44,4 @@ jobs:
           context: ./frontend
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/clothing-frontend:latest
+            ghcr.io/manoj4201/clothing-frontend:latest
