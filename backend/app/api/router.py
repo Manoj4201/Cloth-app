@@ -1,7 +1,7 @@
 from fastapi import APIRouter
 from app.api.routes import health, products, orders
 
-api_router = APIRouter()
+api_router = APIRouter( )
 
 api_router.include_router(health.router, prefix="", tags=["Health"])
 api_router.include_router(products.router, prefix="/products", tags=["Products"])

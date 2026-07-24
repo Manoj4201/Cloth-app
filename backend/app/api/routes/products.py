@@ -16,9 +16,9 @@ def products(db: Session = Depends(get_db)):
     return get_products(db)
 
 
-# @router.get("/", response_model=list[ProductResponse])
-# def get_products(db: Session = Depends(get_db)):
-#     return db.query(Product).all()
+@router.get("/", response_model=list[ProductResponse])
+def get_products(db: Session = Depends(get_db)):
+    return db.query(Product).all()
 
 
 @router.get("/{product_id}", response_model=ProductResponse)
