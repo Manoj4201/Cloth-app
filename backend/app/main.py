@@ -9,7 +9,7 @@ Base.metadata.create_all(bind=engine)
 app = FastAPI(
     title="Clothing Retail API",
     version="1.0.0",
-)
+) 
 
 
 app.add_middleware(
