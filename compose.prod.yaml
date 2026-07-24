@@ -50,7 +50,7 @@ services:
   backend:
     build:
       context: ./backend
-    image: ghcr.io/Manoj4201/clothing-backend:latest 
+    image: ghcr.io/manoj4201/clothing-backend:latest 
     container_name: clothing_backend
 
     depends_on:
@@ -78,7 +78,7 @@ services:
   frontend:
     build:
       context: ./frontend
-    image: ghcr.io/Manoj4201/clothing-frontend:latest
+    image: ghcr.io/manoj4201/clothing-frontend:latest
     container_name: clothing_frontend
 
     depends_on:
